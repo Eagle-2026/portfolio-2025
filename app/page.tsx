@@ -1,7 +1,3 @@
-
-
-
-
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-slate-800">
@@ -23,13 +19,13 @@ export default function Home() {
           deploying web applications using React, Next.js, TypeScript, Node.js,
           Express, MongoDB, and RESTful APIs. Experienced with authentication,
           authorization, databases, API integration, responsive UI development,
-          form validation, and modern Git/GitHub workflows. Currently focused
-          on building full-stack applications with the MERN stack.{" "}
+          form validation, and modern Git/GitHub workflows. Currently focused on
+          building full-stack applications with the MERN stack.{" "}
           <strong>US Citizen – No sponsorship required.</strong>
         </p>
 
         <a
-          href="/FullStack.pdf"
+          href="/FullStackResume.pdf"
           className="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50"
         >
           Download Resume
@@ -46,16 +42,15 @@ export default function Home() {
             <h3 className="text-xl font-semibold mb-2">Task Manager</h3>
 
             <p className="text-slate-600 mb-4">
-              Full-stack task management application with secure
-              authentication, role-based authorization, task CRUD operations,
-              validation, search, filtering, sorting, pagination, and
-              protected routes.
+              Full-stack task management application with secure authentication,
+              role-based authorization, task CRUD operations, validation,
+              search, filtering, sorting, pagination, and protected routes.
             </p>
 
             <p className="text-sm text-slate-500 mb-2">
               <strong>Tech:</strong> Next.js, TypeScript, React, Tailwind CSS,
-              TanStack React Query, Node.js, Express.js, MongoDB, Mongoose,
-              JWT, bcrypt, Zod
+              TanStack React Query, Node.js, Express.js, MongoDB, Mongoose, JWT,
+              bcrypt, Zod
             </p>
 
             <p className="text-sm text-slate-500 mb-4">
@@ -64,24 +59,23 @@ export default function Home() {
 
             <div className="mt-4 text-sm text-slate-600 space-y-2">
               <p>
-                <strong>Problem:</strong> Users need a secure and organized
-                way to manage personal tasks while keeping task data
-                associated with the authenticated user.
+                <strong>Problem:</strong> Users need a secure and organized way
+                to manage personal tasks while keeping task data associated with
+                the authenticated user.
               </p>
 
               <p>
-                <strong>Solution:</strong> Built a Next.js frontend connected
-                to an Express REST API. Implemented JWT authentication with
+                <strong>Solution:</strong> Built a Next.js frontend connected to
+                an Express REST API. Implemented JWT authentication with
                 HttpOnly cookies, bcrypt password hashing, protected routes,
-                role-based authorization, Zod validation, and user-owned
-                tasks.
+                role-based authorization, Zod validation, and user-owned tasks.
               </p>
 
               <p>
                 <strong>Features:</strong> Signup, login, logout, protected
-                dashboard, task creation, editing, deletion, search,
-                filtering, sorting, pagination, validation, loading/error
-                states, and responsive UI.
+                dashboard, task creation, editing, deletion, search, filtering,
+                sorting, pagination, validation, loading/error states, and
+                responsive UI.
               </p>
 
               <p>
@@ -91,10 +85,10 @@ export default function Home() {
               </p>
 
               <p>
-                <strong>Production:</strong> Deployed the frontend to Vercel
-                and backend to Render with MongoDB Atlas. Verified
-                authentication, API integration, protected routes, and CRUD
-                functionality in production.
+                <strong>Production:</strong> Deployed the frontend to Vercel and
+                backend to Render with MongoDB Atlas. Verified authentication,
+                API integration, protected routes, and CRUD functionality in
+                production.
               </p>
             </div>
 
@@ -156,8 +150,8 @@ export default function Home() {
 
               <p>
                 <strong>Solution:</strong> Used Auth.js for authentication,
-                Prisma for database access, PostgreSQL for persistent data,
-                and React Query for server-state management.
+                Prisma for database access, PostgreSQL for persistent data, and
+                React Query for server-state management.
               </p>
 
               <p>
@@ -224,8 +218,8 @@ export default function Home() {
               </p>
 
               <p>
-                <strong>Workflow:</strong> Incremental improvements with
-                testing and deployment checks.
+                <strong>Workflow:</strong> Incremental improvements with testing
+                and deployment checks.
               </p>
             </div>
 
@@ -266,8 +260,8 @@ export default function Home() {
 
             <div className="mt-4 text-sm text-slate-600 space-y-2">
               <p>
-                <strong>Problem:</strong> Multi-step forms can lose progress
-                and make it difficult for users to navigate between steps.
+                <strong>Problem:</strong> Multi-step forms can lose progress and
+                make it difficult for users to navigate between steps.
               </p>
 
               <p>
@@ -316,9 +310,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto space-y-8">
           {/* FRONTEND */}
           <div>
-            <h3 className="text-lg font-semibold mb-3 text-center">
-              Frontend
-            </h3>
+            <h3 className="text-lg font-semibold mb-3 text-center">Frontend</h3>
 
             <div className="flex flex-wrap justify-center gap-3">
               {[
@@ -336,10 +328,7 @@ export default function Home() {
                 "Form Validation",
                 "Error Handling",
               ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
-                >
+                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
                   {skill}
                 </span>
               ))}
@@ -348,9 +337,7 @@ export default function Home() {
 
           {/* BACKEND */}
           <div>
-            <h3 className="text-lg font-semibold mb-3 text-center">
-              Backend
-            </h3>
+            <h3 className="text-lg font-semibold mb-3 text-center">Backend</h3>
 
             <div className="flex flex-wrap justify-center gap-3">
               {[
@@ -368,10 +355,7 @@ export default function Home() {
                 "CORS",
                 "API Integration",
               ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
-                >
+                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
                   {skill}
                 </span>
               ))}
@@ -380,9 +364,7 @@ export default function Home() {
 
           {/* DATABASE */}
           <div>
-            <h3 className="text-lg font-semibold mb-3 text-center">
-              Database
-            </h3>
+            <h3 className="text-lg font-semibold mb-3 text-center">Database</h3>
 
             <div className="flex flex-wrap justify-center gap-3">
               {[
@@ -392,10 +374,7 @@ export default function Home() {
                 "PostgreSQL",
                 "Prisma ORM",
               ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
-                >
+                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
                   {skill}
                 </span>
               ))}
@@ -426,10 +405,7 @@ export default function Home() {
                 "Debugging",
                 "Deployment Verification",
               ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
-                >
+                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
                   {skill}
                 </span>
               ))}
@@ -443,10 +419,7 @@ export default function Home() {
         <h2 className="text-2xl font-bold mb-4">Contact</h2>
 
         <div className="flex justify-center gap-6">
-          <a
-            href="mailto:aq.2025@yahoo.com"
-            className="hover:underline"
-          >
+          <a href="mailto:aq.2025@yahoo.com" className="hover:underline">
             Email
           </a>
 
@@ -472,4 +445,3 @@ export default function Home() {
     </main>
   );
 }
-
