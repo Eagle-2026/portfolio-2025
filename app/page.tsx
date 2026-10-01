@@ -4,24 +4,24 @@ export default function Home() {
       {/* HERO SECTION */}
       <section className="py-24 flex flex-col items-center text-center px-6">
         <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-          Hi, I’m <span className="text-blue-600">A.Qayyum</span>
+          Hi, I’m <span className="text-blue-600">Abdul Q.</span>
         </h1>
 
         <p className="text-xl md:text-2xl text-slate-600 mb-6">
           <span className="font-bold">FULL-STACK DEVELOPER</span>
+
           <span className="block">
-            React • Next.js • Node.js • Express • MongoDB • TypeScript
+            React • Next.js • Node.js • Express • MongoDB • PostgreSQL • TypeScript
           </span>
         </p>
 
         <p className="max-w-xl text-slate-500 mb-8">
-          Junior Full-Stack Developer with hands-on experience building and
-          deploying web applications using React, Next.js, TypeScript, Node.js,
-          Express, MongoDB, and RESTful APIs. Experienced with authentication,
-          authorization, databases, API integration, responsive UI development,
-          form validation, and modern Git/GitHub workflows. Currently focused on
-          building full-stack applications with the MERN stack.{" "}
-          <strong>US Citizen – No sponsorship required.</strong>
+          Full-Stack Developer with hands-on experience building and deploying
+          web applications using React, Next.js, TypeScript, Node.js,
+          Express.js, MongoDB, PostgreSQL, Redis, and Docker. Experienced with
+          RESTful APIs, authentication and authorization, database integration,
+          responsive UI development, testing, and modern Git/GitHub workflows.
+          US Citizen – No sponsorship required.
         </p>
 
         <a
@@ -44,17 +44,19 @@ export default function Home() {
             <p className="text-slate-600 mb-4">
               Full-stack task management application with secure authentication,
               role-based authorization, task CRUD operations, validation,
-              search, filtering, sorting, pagination, and protected routes.
+              search, filtering, sorting, pagination, background jobs, and
+              protected routes.
             </p>
 
             <p className="text-sm text-slate-500 mb-2">
               <strong>Tech:</strong> Next.js, TypeScript, React, Tailwind CSS,
-              TanStack React Query, Node.js, Express.js, MongoDB, Mongoose, JWT,
-              bcrypt, Zod
+              TanStack React Query, Node.js, Express.js, MongoDB, Mongoose,
+              Redis, BullMQ, Docker, JWT, bcrypt, Zod
             </p>
 
             <p className="text-sm text-slate-500 mb-4">
-              <strong>Deployment:</strong> Vercel, Render, MongoDB Atlas
+              <strong>Deployment:</strong> Vercel, Render, MongoDB Atlas, Render
+              Valkey
             </p>
 
             <div className="mt-4 text-sm text-slate-600 space-y-2">
@@ -85,10 +87,16 @@ export default function Home() {
               </p>
 
               <p>
+                <strong>Background Processing:</strong> Integrated Redis and
+                BullMQ for background task processing and used Docker Compose
+                for local API, database, Redis, and worker services.
+              </p>
+
+              <p>
                 <strong>Production:</strong> Deployed the frontend to Vercel and
-                backend to Render with MongoDB Atlas. Verified authentication,
-                API integration, protected routes, and CRUD functionality in
-                production.
+                backend to Render with MongoDB Atlas and Render Valkey. Verified
+                authentication, API integration, protected routes, CRUD
+                functionality, and background job processing in production.
               </p>
             </div>
 
@@ -122,24 +130,77 @@ export default function Home() {
             </div>
           </div>
 
+          {/* POSTGRESQL TASK MANAGER API */}
+          <div className="bg-white p-6 rounded-xl shadow">
+            <h3 className="text-xl font-semibold mb-2">
+              Task Manager API – PostgreSQL Edition
+            </h3>
+
+            <p className="text-slate-600 mb-4">
+              PostgreSQL implementation of the Task Manager backend, rebuilt
+              from MongoDB/Mongoose while preserving authentication,
+              authorization, validation, background jobs, and layered
+              architecture.
+            </p>
+
+            <p className="text-sm text-slate-500 mb-2">
+              <strong>Tech:</strong> Node.js, Express.js, TypeScript,
+              PostgreSQL, Redis, BullMQ, Docker, JWT, bcrypt, Zod
+            </p>
+
+            <div className="mt-4 text-sm text-slate-600 space-y-2">
+              <p>
+                <strong>Database Migration:</strong> Replaced MongoDB ObjectId
+                relationships with PostgreSQL integer IDs and foreign keys.
+              </p>
+
+              <p>
+                <strong>Architecture:</strong> Preserved the Route → Controller
+                → Service → Repository architecture while replacing Mongoose
+                queries with SQL-based repository logic.
+              </p>
+
+              <p>
+                <strong>Database:</strong> Added SQL migrations for users, tasks,
+                and sessions with PostgreSQL relational persistence.
+              </p>
+
+              <p>
+                <strong>Development:</strong> Used Docker Compose to run the API,
+                PostgreSQL, Redis, and BullMQ worker locally.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-3 mt-5">
+              <a
+                href="https://github.com/Eagle-2026/task-manager-api-postgresql"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 hover:underline"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+
           {/* JOB TRACKER */}
           <div className="bg-white p-6 rounded-xl shadow">
             <h3 className="text-xl font-semibold mb-2">Job Tracker</h3>
 
             <p className="text-slate-600 mb-4">
               Full-stack job tracking application with secure authentication,
-              CRUD operations, server-state management, and a structured UI
-              designed in Figma before development.
+              CRUD operations, server-state management, relational data, and a
+              structured responsive UI.
             </p>
 
             <p className="text-sm text-slate-500 mb-2">
-              <strong>Tech:</strong> Next.js App Router, React, Prisma ORM,
-              PostgreSQL, React Query, Auth.js
+              <strong>Tech:</strong> Next.js App Router, React, TypeScript,
+              Prisma ORM, PostgreSQL, TanStack React Query, React Hook Form,
+              Zod, Auth.js
             </p>
 
             <p className="text-sm text-slate-500 mb-4">
-              <strong>Design:</strong> Figma UI/UX wireframes and dashboard
-              planning before development
+              <strong>Deployment:</strong> Vercel, Neon PostgreSQL
             </p>
 
             <div className="mt-4 text-sm text-slate-600 space-y-2">
@@ -150,18 +211,20 @@ export default function Home() {
 
               <p>
                 <strong>Solution:</strong> Used Auth.js for authentication,
-                Prisma for database access, PostgreSQL for persistent data, and
-                React Query for server-state management.
+                Prisma for database access, PostgreSQL for persistent data,
+                React Hook Form and Zod for validated forms, and TanStack React
+                Query for server-state management.
               </p>
 
               <p>
                 <strong>Outcome:</strong> Deployed to Vercel with protected
-                routes and CRUD functionality.
+                functionality, relational user/job data, and CRUD operations.
               </p>
 
               <p>
-                <strong>Workflow:</strong> Feature branches, incremental
-                commits, testing, refactoring, and deployment verification.
+                <strong>Workflow:</strong> Used feature branches, pull requests,
+                incremental commits, testing, refactoring, and deployment
+                verification.
               </p>
             </div>
 
@@ -198,7 +261,7 @@ export default function Home() {
 
             <p className="text-sm text-slate-500 mb-4">
               <strong>Tech:</strong> React, Material UI, Context API,
-              LocalStorage
+              LocalStorage, Jest, React Testing Library
             </p>
 
             <div className="mt-4 text-sm text-slate-600 space-y-2">
@@ -213,13 +276,14 @@ export default function Home() {
               </p>
 
               <p>
-                <strong>Outcome:</strong> Fully responsive React application
-                deployed to Vercel.
+                <strong>Outcome:</strong> Built a responsive React application
+                with create, edit, delete, complete, and filtering
+                functionality.
               </p>
 
               <p>
-                <strong>Workflow:</strong> Incremental improvements with testing
-                and deployment checks.
+                <strong>Testing:</strong> Added Jest and React Testing Library
+                tests for core user interactions.
               </p>
             </div>
 
@@ -250,12 +314,13 @@ export default function Home() {
 
             <p className="text-slate-600 mb-4">
               Multi-step employment form with validation, saved progress,
-              persistent form state, and responsive design.
+              persistent form state, reusable components, and responsive
+              design.
             </p>
 
             <p className="text-sm text-slate-500 mb-4">
-              <strong>Tech:</strong> React, Tailwind CSS, Context API,
-              LocalStorage
+              <strong>Tech:</strong> React, React Router, Tailwind CSS, Context
+              API, LocalStorage
             </p>
 
             <div className="mt-4 text-sm text-slate-600 space-y-2">
@@ -271,12 +336,8 @@ export default function Home() {
 
               <p>
                 <strong>Outcome:</strong> Created a responsive multi-step
-                experience with persistent user data.
-              </p>
-
-              <p>
-                <strong>Workflow:</strong> Iterative development with testing
-                and deployment validation.
+                experience with persistent user data and client-side
+                validation.
               </p>
             </div>
 
@@ -328,7 +389,10 @@ export default function Home() {
                 "Form Validation",
                 "Error Handling",
               ].map((skill) => (
-                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
+                <span
+                  key={skill}
+                  className="px-4 py-2 bg-slate-100 rounded-lg"
+                >
                   {skill}
                 </span>
               ))}
@@ -354,8 +418,14 @@ export default function Home() {
                 "Zod Validation",
                 "CORS",
                 "API Integration",
+                "Auth.js / NextAuth",
+                "Redis",
+                "BullMQ",
               ].map((skill) => (
-                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
+                <span
+                  key={skill}
+                  className="px-4 py-2 bg-slate-100 rounded-lg"
+                >
                   {skill}
                 </span>
               ))}
@@ -369,12 +439,14 @@ export default function Home() {
             <div className="flex flex-wrap justify-center gap-3">
               {[
                 "MongoDB",
-                "MongoDB Atlas",
                 "Mongoose",
                 "PostgreSQL",
                 "Prisma ORM",
               ].map((skill) => (
-                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
+                <span
+                  key={skill}
+                  className="px-4 py-2 bg-slate-100 rounded-lg"
+                >
                   {skill}
                 </span>
               ))}
@@ -393,10 +465,15 @@ export default function Home() {
                 "GitHub",
                 "Vercel",
                 "Render",
+                "Docker",
+                "Docker Compose",
                 "MongoDB Atlas",
+                "Neon",
+                "Postman",
                 "Figma",
                 "Jest",
                 "React Testing Library",
+                "Client-side State Management",
                 "GitHub Issues",
                 "Feature Branches",
                 "Pull Requests",
@@ -404,8 +481,14 @@ export default function Home() {
                 "Refactoring",
                 "Debugging",
                 "Deployment Verification",
+                "Responsive Design",
+                "Accessibility",
+                "Form Validation",
               ].map((skill) => (
-                <span key={skill} className="px-4 py-2 bg-slate-100 rounded-lg">
+                <span
+                  key={skill}
+                  className="px-4 py-2 bg-slate-100 rounded-lg"
+                >
                   {skill}
                 </span>
               ))}
@@ -418,7 +501,7 @@ export default function Home() {
       <section className="py-16 bg-slate-800 text-white text-center">
         <h2 className="text-2xl font-bold mb-4">Contact</h2>
 
-        <div className="flex justify-center gap-6">
+        <div className="flex justify-center gap-6 flex-wrap">
           <a href="mailto:aq.2025@yahoo.com" className="hover:underline">
             Email
           </a>
