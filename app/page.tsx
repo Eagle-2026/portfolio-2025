@@ -1,530 +1,135 @@
-export default function Home() {
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Full-Stack Developer | AppSec & IT Support | Abdul Q.",
+  description:
+    "Abdul Q. — Full-Stack Developer with skills in React, Next.js, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, application security fundamentals, and entry-level IT Support.",
+};
+
+export default function HomePage() {
   return (
-    <main className="min-h-screen bg-white text-slate-800">
-      {/* HERO SECTION */}
-      <section className="py-24 flex flex-col items-center text-center px-6">
-        <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-          Hi, I’m <span className="text-blue-600">Abdul Q.</span>
-        </h1>
-
-        <p className="text-xl md:text-2xl text-slate-600 mb-6">
-          <span className="font-bold">FULL-STACK DEVELOPER</span>
-
-          <span className="block">
-            React • Next.js • Node.js • Express • MongoDB • PostgreSQL • TypeScript
-          </span>
-        </p>
-
-        <p className="max-w-xl text-slate-500 mb-8">
-          Full-Stack Developer with hands-on experience building and deploying
-          web applications using React, Next.js, TypeScript, Node.js,
-          Express.js, MongoDB, PostgreSQL, Redis, and Docker. Experienced with
-          RESTful APIs, authentication and authorization, database integration,
-          responsive UI development, testing, and modern Git/GitHub workflows.
-          US Citizen – No sponsorship required.
-        </p>
-
-        <a
-          href="/FullStackResume.pdf"
-          className="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50"
+    <main className="min-h-screen bg-white text-slate-900">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+        <section
+          aria-labelledby="home-heading"
+          className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-12"
         >
-          Download Resume
-        </a>
-      </section>
+          {/* LEFT SIDE — INTRODUCTION */}
+          <div className="max-w-3xl">
+            <h1
+              id="home-heading"
+              className="text-4xl font-extrabold leading-tight tracking-tight text-slate-950 sm:text-5xl"
+            >
+              Hi, I&apos;m <span className="text-blue-700">Abdul Q.</span>
+            </h1>
 
-      {/* PROJECTS SECTION */}
-      <section id="projects" className="py-10 px-6 bg-slate-50">
-        <h2 className="text-3xl font-bold text-center mb-12">Projects</h2>
-
-        <div className="max-w-6xl mx-auto grid gap-8 md:grid-cols-2">
-          {/* TASK MANAGER */}
-          <div className="bg-white p-6 rounded-xl shadow">
-            <h3 className="text-xl font-semibold mb-2">Task Manager</h3>
-
-            <p className="text-slate-600 mb-4">
-              Full-stack task management application with secure authentication,
-              role-based authorization, task CRUD operations, validation,
-              search, filtering, sorting, pagination, background jobs, and
-              protected routes.
+            {/* PROFESSIONAL HEADLINE */}
+            <p className="mt-5 text-base font-semibold leading-7 text-slate-800 sm:text-lg">
+              Full-Stack Developer
+              <span className="mx-2 text-slate-400">|</span>
+              AppSec Fundamentals
+              <span className="mx-2 text-slate-400">|</span>
+              Entry-Level IT Support
             </p>
 
-            <p className="text-sm text-slate-500 mb-2">
-              <strong>Tech:</strong> Next.js, TypeScript, React, Tailwind CSS,
-              TanStack React Query, Node.js, Express.js, MongoDB, Mongoose,
-              Redis, BullMQ, Docker, JWT, bcrypt, Zod
-            </p>
-
-            <p className="text-sm text-slate-500 mb-4">
-              <strong>Deployment:</strong> Vercel, Render, MongoDB Atlas, Render
-              Valkey
-            </p>
-
-            <div className="mt-4 text-sm text-slate-600 space-y-2">
+            {/* CAREER INTRODUCTION */}
+            <div className="mt-9 space-y-6 text-base leading-8 text-slate-700">
               <p>
-                <strong>Problem:</strong> Users need a secure and organized way
-                to manage personal tasks while keeping task data associated with
-                the authenticated user.
+                <strong className="font-semibold text-slate-950">
+                  Full-Stack Development:
+                </strong>{" "}
+                I build responsive web applications using React, Next.js,
+                TypeScript, Node.js, Express.js, MongoDB, and PostgreSQL. My
+                project experience includes REST APIs, authentication, database
+                integration, automated testing, Git version control, and cloud
+                deployment. My portfolio includes six frontend, backend, and
+                full-stack projects.
               </p>
 
               <p>
-                <strong>Solution:</strong> Built a Next.js frontend connected to
-                an Express REST API. Implemented JWT authentication with
-                HttpOnly cookies, bcrypt password hashing, protected routes,
-                role-based authorization, Zod validation, and user-owned tasks.
+                <strong className="font-semibold text-slate-950">
+                  Application Security (AppSec Fundamentals):
+                </strong>{" "}
+                I implement and test practical security controls, including
+                authentication, authorization, role-based access control (RBAC),
+                input validation, API rate limiting, and payment webhook
+                signature verification. My security knowledge covers OWASP Top
+                10, web and API security, secure development practices, and
+                application security testing.
               </p>
 
               <p>
-                <strong>Features:</strong> Signup, login, logout, protected
-                dashboard, task creation, editing, deletion, search, filtering,
-                sorting, pagination, validation, loading/error states, and
-                responsive UI.
-              </p>
-
-              <p>
-                <strong>Architecture:</strong> Separated frontend and backend
-                into two GitHub repositories with RESTful API communication
-                between the Next.js frontend and Express backend.
-              </p>
-
-              <p>
-                <strong>Background Processing:</strong> Integrated Redis and
-                BullMQ for background task processing and used Docker Compose
-                for local API, database, Redis, and worker services.
-              </p>
-
-              <p>
-                <strong>Production:</strong> Deployed the frontend to Vercel and
-                backend to Render with MongoDB Atlas and Render Valkey. Verified
-                authentication, API integration, protected routes, CRUD
-                functionality, and background job processing in production.
+                <strong className="font-semibold text-slate-950">
+                  IT Support / Help Desk:
+                </strong>{" "}
+                I bring hands-on technical troubleshooting experience from
+                software development, including Windows, command-line tools,
+                software installation and configuration, log analysis, software
+                troubleshooting, and technical documentation. My technical focus
+                aligns with CompTIA A+ Core 1 and Core 2 fundamentals, including
+                computer hardware, networking, operating systems, IT security,
+                and structured troubleshooting.
               </p>
             </div>
 
-            <div className="flex flex-wrap gap-3 mt-5">
-              <a
-                href="https://task-manager-frontend-xi-kohl.vercel.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                Live Demo
-              </a>
-
-              <a
-                href="https://github.com/Eagle-2026/task-manager-frontend"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                Frontend GitHub
-              </a>
-
-              <a
-                href="https://github.com/Eagle-2026/task-manager-api"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                Backend GitHub
-              </a>
-            </div>
+            {/* WORK AUTHORIZATION */}
+            <p className="mt-9 border-t border-slate-200 pt-5 text-sm font-medium text-slate-600">
+              U.S. Citizen · No sponsorship required
+            </p>
           </div>
 
-          {/* POSTGRESQL TASK MANAGER API */}
-          <div className="bg-white p-6 rounded-xl shadow">
-            <h3 className="text-xl font-semibold mb-2">
-              Task Manager API – PostgreSQL Edition
-            </h3>
+          {/* RIGHT SIDE — RÉSUMÉ & PROFESSIONAL LINKS */}
+          <div className="lg:mt-2">
+            {/* DOWNLOAD RÉSUMÉ */}
+            <a
+              href="/FullStackResume.pdf"
+              download="FullStackResume.pdf"
+              className="inline-flex min-h-14 w-full items-center justify-center rounded-lg bg-blue-700 px-5 py-4 text-center text-base font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
+            >
+              Download Résumé
+            </a>
 
-            <p className="text-slate-600 mb-4">
-              PostgreSQL implementation of the Task Manager backend, rebuilt
-              from MongoDB/Mongoose while preserving authentication,
-              authorization, validation, background jobs, and layered
-              architecture.
-            </p>
-
-            <p className="text-sm text-slate-500 mb-2">
-              <strong>Tech:</strong> Node.js, Express.js, TypeScript,
-              PostgreSQL, Redis, BullMQ, Docker, JWT, bcrypt, Zod
-            </p>
-
-            <div className="mt-4 text-sm text-slate-600 space-y-2">
-              <p>
-                <strong>Database Migration:</strong> Replaced MongoDB ObjectId
-                relationships with PostgreSQL integer IDs and foreign keys.
-              </p>
-
-              <p>
-                <strong>Architecture:</strong> Preserved the Route → Controller
-                → Service → Repository architecture while replacing Mongoose
-                queries with SQL-based repository logic.
-              </p>
-
-              <p>
-                <strong>Database:</strong> Added SQL migrations for users, tasks,
-                and sessions with PostgreSQL relational persistence.
-              </p>
-
-              <p>
-                <strong>Development:</strong> Used Docker Compose to run the API,
-                PostgreSQL, Redis, and BullMQ worker locally.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap gap-3 mt-5">
+            {/* PROFESSIONAL PROFILES */}
+            <div className="mt-5 flex items-center justify-center gap-7">
+              {/* GITHUB */}
               <a
-                href="https://github.com/Eagle-2026/task-manager-api-postgresql"
+                href="https://github.com/Eagle-2026"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="inline-flex items-center gap-2 rounded-md text-sm font-semibold text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
               >
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="h-5 w-5"
+                >
+                  <path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.09 1.15a10.7 10.7 0 0 1 5.62 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z" />
+                </svg>
                 GitHub
               </a>
-            </div>
-          </div>
 
-          {/* JOB TRACKER */}
-          <div className="bg-white p-6 rounded-xl shadow">
-            <h3 className="text-xl font-semibold mb-2">Job Tracker</h3>
-
-            <p className="text-slate-600 mb-4">
-              Full-stack job tracking application with secure authentication,
-              CRUD operations, server-state management, relational data, and a
-              structured responsive UI.
-            </p>
-
-            <p className="text-sm text-slate-500 mb-2">
-              <strong>Tech:</strong> Next.js App Router, React, TypeScript,
-              Prisma ORM, PostgreSQL, TanStack React Query, React Hook Form,
-              Zod, Auth.js
-            </p>
-
-            <p className="text-sm text-slate-500 mb-4">
-              <strong>Deployment:</strong> Vercel, Neon PostgreSQL
-            </p>
-
-            <div className="mt-4 text-sm text-slate-600 space-y-2">
-              <p>
-                <strong>Problem:</strong> Needed a structured way to track job
-                applications and manage application data securely.
-              </p>
-
-              <p>
-                <strong>Solution:</strong> Used Auth.js for authentication,
-                Prisma for database access, PostgreSQL for persistent data,
-                React Hook Form and Zod for validated forms, and TanStack React
-                Query for server-state management.
-              </p>
-
-              <p>
-                <strong>Outcome:</strong> Deployed to Vercel with protected
-                functionality, relational user/job data, and CRUD operations.
-              </p>
-
-              <p>
-                <strong>Workflow:</strong> Used feature branches, pull requests,
-                incremental commits, testing, refactoring, and deployment
-                verification.
-              </p>
-            </div>
-
-            <div className="flex gap-3 mt-4">
+              {/* LINKEDIN */}
               <a
-                href="https://job-tracker-bice.vercel.app"
+                href="https://www.linkedin.com/in/abdul-q-9b60233a3/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="inline-flex items-center gap-2 rounded-md text-sm font-semibold text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
               >
-                Live Demo
-              </a>
-
-              <a
-                href="https://github.com/Eagle-2026/job-tracker"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                GitHub
-              </a>
-            </div>
-          </div>
-
-          {/* TODO APP */}
-          <div className="bg-white p-6 rounded-xl shadow">
-            <h3 className="text-xl font-semibold mb-2">Todo App</h3>
-
-            <p className="text-slate-600 mb-4">
-              Responsive React application for managing daily tasks with
-              filtering, dark/light mode, notifications, and persistent local
-              storage.
-            </p>
-
-            <p className="text-sm text-slate-500 mb-4">
-              <strong>Tech:</strong> React, Material UI, Context API,
-              LocalStorage, Jest, React Testing Library
-            </p>
-
-            <div className="mt-4 text-sm text-slate-600 space-y-2">
-              <p>
-                <strong>Problem:</strong> Basic todo applications often lack
-                persistent data and a structured user experience.
-              </p>
-
-              <p>
-                <strong>Solution:</strong> Managed application state with
-                Context API and persisted tasks using LocalStorage.
-              </p>
-
-              <p>
-                <strong>Outcome:</strong> Built a responsive React application
-                with create, edit, delete, complete, and filtering
-                functionality.
-              </p>
-
-              <p>
-                <strong>Testing:</strong> Added Jest and React Testing Library
-                tests for core user interactions.
-              </p>
-            </div>
-
-            <div className="flex gap-3 mt-4">
-              <a
-                href="https://todo-list-two-kappa-56.vercel.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                Live Demo
-              </a>
-
-              <a
-                href="https://github.com/Eagle-2026/todo-list-2025"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                GitHub
-              </a>
-            </div>
-          </div>
-
-          {/* EMPLOYMENT FORM */}
-          <div className="bg-white p-6 rounded-xl shadow">
-            <h3 className="text-xl font-semibold mb-2">Employment Form</h3>
-
-            <p className="text-slate-600 mb-4">
-              Multi-step employment form with validation, saved progress,
-              persistent form state, reusable components, and responsive
-              design.
-            </p>
-
-            <p className="text-sm text-slate-500 mb-4">
-              <strong>Tech:</strong> React, React Router, Tailwind CSS, Context
-              API, LocalStorage
-            </p>
-
-            <div className="mt-4 text-sm text-slate-600 space-y-2">
-              <p>
-                <strong>Problem:</strong> Multi-step forms can lose progress and
-                make it difficult for users to navigate between steps.
-              </p>
-
-              <p>
-                <strong>Solution:</strong> Managed form state across multiple
-                steps using Context API and LocalStorage.
-              </p>
-
-              <p>
-                <strong>Outcome:</strong> Created a responsive multi-step
-                experience with persistent user data and client-side
-                validation.
-              </p>
-            </div>
-
-            <div className="flex gap-3 mt-4">
-              <a
-                href="https://employment-form-2025.vercel.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                Live Demo
-              </a>
-
-              <a
-                href="https://github.com/Eagle-2026/employment-form-2025"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                GitHub
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SKILLS SECTION */}
-      <section className="py-20 px-6">
-        <h2 className="text-3xl font-bold text-center mb-10">Skills</h2>
-
-        <div className="max-w-4xl mx-auto space-y-8">
-          {/* FRONTEND */}
-          <div>
-            <h3 className="text-lg font-semibold mb-3 text-center">Frontend</h3>
-
-            <div className="flex flex-wrap justify-center gap-3">
-              {[
-                "HTML",
-                "CSS",
-                "JavaScript (ES6+)",
-                "TypeScript",
-                "React",
-                "Next.js (App Router)",
-                "Tailwind CSS",
-                "Bootstrap",
-                "TanStack React Query",
-                "React Hook Form",
-                "Responsive UI Design",
-                "Form Validation",
-                "Error Handling",
-              ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="h-5 w-5 text-blue-700"
                 >
-                  {skill}
-                </span>
-              ))}
+                  <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52C22 2.68 21.31 2 20.45 2ZM8 19H5V9h3v10ZM6.5 7.7a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.6c0-1.34-.03-3.06-1.87-3.06-1.88 0-2.17 1.46-2.17 2.97V19H9V9h2.85v1.37h.04a3.13 3.13 0 0 1 2.82-1.55C17.73 8.82 19 10.8 19 13.38V19Z" />
+                </svg>
+                LinkedIn
+              </a>
             </div>
           </div>
-
-          {/* BACKEND */}
-          <div>
-            <h3 className="text-lg font-semibold mb-3 text-center">Backend</h3>
-
-            <div className="flex flex-wrap justify-center gap-3">
-              {[
-                "Node.js",
-                "Express.js",
-                "RESTful APIs",
-                "API Design",
-                "Middleware",
-                "JWT Authentication",
-                "Authentication & Authorization",
-                "Role-Based Authorization",
-                "Protected Routes",
-                "bcrypt",
-                "Zod Validation",
-                "CORS",
-                "API Integration",
-                "Auth.js / NextAuth",
-                "Redis",
-                "BullMQ",
-              ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </div>
-
-          {/* DATABASE */}
-          <div>
-            <h3 className="text-lg font-semibold mb-3 text-center">Database</h3>
-
-            <div className="flex flex-wrap justify-center gap-3">
-              {[
-                "MongoDB",
-                "Mongoose",
-                "PostgreSQL",
-                "Prisma ORM",
-              ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </div>
-
-          {/* TOOLS & WORKFLOW */}
-          <div>
-            <h3 className="text-lg font-semibold mb-3 text-center">
-              Tools & Workflow
-            </h3>
-
-            <div className="flex flex-wrap justify-center gap-3">
-              {[
-                "Git",
-                "GitHub",
-                "Vercel",
-                "Render",
-                "Docker",
-                "Docker Compose",
-                "MongoDB Atlas",
-                "Neon",
-                "Postman",
-                "Figma",
-                "Jest",
-                "React Testing Library",
-                "Client-side State Management",
-                "GitHub Issues",
-                "Feature Branches",
-                "Pull Requests",
-                "Incremental Commits",
-                "Refactoring",
-                "Debugging",
-                "Deployment Verification",
-                "Responsive Design",
-                "Accessibility",
-                "Form Validation",
-              ].map((skill) => (
-                <span
-                  key={skill}
-                  className="px-4 py-2 bg-slate-100 rounded-lg"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CONTACT SECTION */}
-      <section className="py-16 bg-slate-800 text-white text-center">
-        <h2 className="text-2xl font-bold mb-4">Contact</h2>
-
-        <div className="flex justify-center gap-6 flex-wrap">
-          <a href="mailto:aq.2025@yahoo.com" className="hover:underline">
-            Email
-          </a>
-
-          <a
-            href="https://github.com/Eagle-2026"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:underline"
-          >
-            GitHub
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/a-q-9b60233a3/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:underline"
-          >
-            LinkedIn
-          </a>
-        </div>
-      </section>
+        </section>
+      </div>
     </main>
   );
 }
