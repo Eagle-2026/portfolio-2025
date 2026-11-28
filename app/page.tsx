@@ -82,8 +82,8 @@ export default function HomePage() {
           <div className="lg:mt-2">
             {/* DOWNLOAD RÉSUMÉ */}
             <a
-              href="/FullStackResume.pdf"
-              download="FullStackResume.pdf"
+              href="/Resume-Final.docx"
+              download="Abdul-Q-Resume.docx"
               className="inline-flex min-h-14 w-full items-center justify-center rounded-lg bg-blue-700 px-5 py-4 text-center text-base font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
             >
               Download Résumé
